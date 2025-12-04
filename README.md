@@ -38,3 +38,12 @@
 | Главный экран | Поиск | Прогноз на неделю |
 |:---:|:---:|:---:|
 | ![Screenshot_20251204-150635](https://github.com/user-attachments/assets/7b9eac7c-1c1f-43ab-b415-09db49a30f56) | ![Screenshot_20251204-150734](https://github.com/user-attachments/assets/27ef67e4-427a-499a-8641-342ad3ef67e7) | ![Screenshot_20251204-150703](https://github.com/user-attachments/assets/f32f4f7b-4858-418f-b6c3-9e914fad6f82) |
+
+
+---
+
+## 📱 Демонстрация (Demo)
+
+![Adobe Express - Screen_Recording_20251204_150738](https://github.com/user-attachments/assets/e206fdbb-0958-4b10-bd80-49769d189e80)
+
+---
